@@ -13,3 +13,6 @@ dialog{border:0;border-radius:1rem;width:min(calc(100% - 1rem),32rem);max-height
 @media(min-width:58rem){.topo{grid-template-columns:auto minmax(0,1fr) auto;gap:1.5rem}.topo nav{grid-column:auto;grid-row:1;display:flex;justify-content:center;padding:0;border:0;gap:.4rem 1.25rem}.topo .acoes{grid-column:3}.topo #menu{display:none}}
 @media(max-width:23rem){.grade{grid-template-columns:1fr}.filtros{grid-template-columns:1fr}.acoes{gap:0}.icone{width:2.5rem}.marca small{letter-spacing:0}.topo .busca-topo{display:none}.titulo{gap:.35rem}.whatsapp{max-width:calc(100% - 1.6rem)}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.botao,.categoria{transition:background-color .15s,border-color .15s}}@media(forced-colors:active){.botao,.icone,.categoria{border:1px solid ButtonText}}
+
+/* A imagem mantém sua proporção e o contêiner não encolhe. */
+.hero-arte picture,.foto-produto picture{display:block;width:100%;min-width:0}.categoria picture{display:block;width:100%;height:100%;min-width:0}.resultado{min-height:1.2em}
